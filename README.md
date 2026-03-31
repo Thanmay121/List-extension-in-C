@@ -44,8 +44,4 @@ Currently, the project functions as a drop-in file.
         return 0;
     }
     ```
-*(Note: Including a `.c` file directly is great for quick standalone testing. As the project grows, consider splitting the declarations into a `.h` header file!)*
 
-## Project Structure
-
-* `pylist.c`: The core implementation file containing the dynamic memory allocation logic for `list()` and `append()`.
